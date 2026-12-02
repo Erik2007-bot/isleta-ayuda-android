@@ -1,3 +1,31 @@
 <resources>
     <string name="app_name">IsletaAyuda</string>
+    <string name="recursos_disponibles">Recursos disponibles</string>
+    <string name="recursos_introduccion">Aquí podrás consultar ayudas sociales, empleo y formación.</string>
+    <string name="recursos_cargando">Cargando recursos…</string>
+    <string name="recursos_permiso_red_local">Permite el acceso a la red local para consultar los recursos.</string>
+    <string name="recursos_vacios">No hay recursos disponibles.</string>
+    <string name="recursos_error">No se pudieron cargar los recursos. Comprueba que el servidor esté en marcha.</string>
+    <string name="recurso_categorias">Categorías: %1$s</string>
+    <string name="recurso_sin_categorias">Sin categorías</string>
+    <string name="anadir_recurso">Añadir recurso</string>
+    <string name="nuevo_recurso">Nuevo recurso</string>
+    <string name="editar_recurso">Editar recurso</string>
+    <string name="eliminar_recurso">Eliminar recurso</string>
+    <string name="editar">Editar</string>
+    <string name="eliminar">Eliminar</string>
+    <string name="nombre_recurso">Nombre</string>
+    <string name="descripcion_recurso">Descripción</string>
+    <string name="guardar">Guardar</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="recurso_token_admin">JWT de administración</string>
+    <string name="recurso_token_ayuda">Introduce el token sin el prefijo Bearer.</string>
+    <string name="recurso_campos_obligatorios">Completa el nombre, la descripción y el token.</string>
+    <string name="recurso_guardando">Guardando…</string>
+    <string name="recurso_eliminando">Eliminando recurso…</string>
+    <string name="recurso_confirmar_eliminar">¿Quieres eliminar «%1$s» (ID %2$d)? Introduce el JWT de administración sin el prefijo Bearer para confirmar.</string>
+    <string name="recurso_token_obligatorio">Introduce el JWT para confirmar.</string>
+    <string name="recurso_error_autorizacion">El token no es válido, ha caducado o no tiene permisos de administración.</string>
+    <string name="recurso_error_guardar">No se pudo confirmar el guardado. Comprueba el listado antes de volver a intentarlo.</string>
+    <string name="recurso_error_eliminar">No se pudo confirmar el borrado. Vuelve a abrir el listado antes de intentarlo otra vez.</string>
 </resources>

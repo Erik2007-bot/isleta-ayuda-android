@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingHorizontal="24dp"
+    android:paddingTop="12dp">
+
+    <EditText
+        android:id="@+id/token_eliminar_recurso"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/recurso_token_admin"
+        android:importantForAutofill="no"
+        android:inputType="textPassword"
+        android:saveEnabled="false" />
+</FrameLayout>
